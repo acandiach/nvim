@@ -96,14 +96,14 @@ end, {
 --     local lines = {
 --       -- "   🚀 Bienvenido a Neovim",
 --       -- "",
---       "  <leader>hh   Ver Comandos",
---       "  <leader>ff  Buscar archivos",
---       "      q       Cerrar ventana",
+--       "   <Space>hh     Ver Comandos",
+--       "   <Space>e    Abrir Explorador",
+--       "       q            Cerrar",
 --     }
 --
 --     vim.api.nvim_buf_set_lines(buf, 0, -1, false, lines)
 --
---     local width = 43
+--     local width = 35
 --     local height = #lines
 --
 --     local win = vim.api.nvim_open_win(buf, true, {
